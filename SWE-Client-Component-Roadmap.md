@@ -1,6 +1,6 @@
 # Overview
 
-The purpose of a generic client for Sensor Web Enablement (SWE) and other standard web service frameworks is to provide the ability to display or process data from these services in a way that is useful to various users. These users have different needs and desires but still wish to be able to discover and access these common assets (e.g. data, sensors, actuators, processes, etc.). The secret is to enable this capability without needing to assume a priori knowledge of these assets. There is an approach that can enable this without requiring the client 
+The purpose of a generic client for Sensor Web Enablement (SWE) and other standard web service frameworks is to provide the ability to display or process data from these services in a way that is useful to various users. These users have different needs and desires but still wish to be able to discover and access these common assets (e.g. data, sensors, actuators, processes, etc.). The secret is to enable this capability without needing to assume a priori knowledge of these assets. There is an approach that can enable this without requiring the client to have extra smarts that would be very difficult to develop. 
 
 # Roles
 
