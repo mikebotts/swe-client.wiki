@@ -16,13 +16,8 @@ We will discuss each of these roles below in order to understand how the pieces 
 ## Front-End Data Developer
 The Data Developer (DD) is responsible for developing the technologies for accessing web services, initiating and supporting data streams, parsing the data stream, and making these data available to graphics or processing systems on the back-end. The development tasks of the DD are:
 
-* Manage projects 
-+ * security
-+ * adding folders and data items
-+ * configuration management
-* Provide GUI for configuring projects
-* * Adding to data tree
-* * Discovering data sources/selecting specific data (e.g. observable properties)
+* Manage projects (security, adding folders and data items, configuration management)
+* Provide GUI for configuring projects (Adding to data tree, discovering data sources, selecting specific data (e.g. observable properties))
 * Establish connections to web services
 * Request data streams
 * Parse data stream and make data available to "pipes" for processors or renderers
