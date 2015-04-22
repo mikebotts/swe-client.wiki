@@ -17,9 +17,9 @@ We will discuss each of these roles below in order to understand how the pieces 
 The Data Developer (DD) is responsible for developing the technologies for accessing web services, initiating and supporting data streams, parsing the data stream, and making these data available to graphics or processing systems on the back-end. The development tasks of the DD are:
 
 * Manage projects 
-* * security
-* * adding folders and data items
-* * configuration management
++ * security
++ * adding folders and data items
++ * configuration management
 * Provide GUI for configuring projects
 * * Adding to data tree
 * * Discovering data sources/selecting specific data (e.g. observable properties)
